@@ -1,5 +1,9 @@
 # Nhật ký thay đổi — Auto Homework Check
 
+## 2026-12-01 — AHC-A01-R3
+
+- Thêm thuật toán tìm video đính kèm theo URL bài viết trên dữ liệu mô phỏng, kiểm thử fixture và [báo cáo phương thức truy cập](experiments/stage_a/AHC-A01-R3.md). Fixture PASS 4/4, nghiệm thu live BLOCKED.
+
 ## 2026-12-01 — AHC-A01
 
 - Thêm phép thử Python qua Meta oEmbed và [báo cáo](experiments/stage_a/AHC-A01.md). HTTP 200 cho URL đích, HTTP 400 cho đối chứng. Gate P0.1 live vẫn bị chặn.

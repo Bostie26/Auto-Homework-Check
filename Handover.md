@@ -125,3 +125,8 @@ Next action cụ thể:
 
 - Đã chạy phép thử Python qua API oEmbed của Meta. HTTP 200 và mã nhúng tham chiếu đúng URL bài viết. Đối chứng ID 0/0 nhận HTTP 400. [Báo cáo và lệnh tái hiện](experiments/stage_a/AHC-A01.md).
 - Chưa xác minh hiển thị nội dung, loại bài đăng hoặc quyền đọc ngoài oEmbed. P0.1 vẫn BLOCKED cho tích hợp live. Nếu tiếp tục đánh giá quyền đọc, bước tiếp theo là xác định loại bài đăng và đối chiếu endpoint cùng quyền của ứng dụng cho đúng loại bài.
+
+## 10. Checkpoint 004 — AHC-A01-R3
+
+- Fixture PASS 4/4. Chương trình nhận URL bài viết và gắn Video ID với bình luận trên dữ liệu tổng hợp. [Báo cáo và lệnh tái hiện](experiments/stage_a/AHC-A01-R3.md).
+- Nghiệm thu live BLOCKED. Chưa xác minh loại tài nguyên, quyền liệt kê bình luận hoặc phương thức được phép trả Video ID đính kèm cho bài thật. Bước tiếp theo là xác minh loại bài và quyền ứng dụng cho hai thao tác này để chạy nghiệm thu.
