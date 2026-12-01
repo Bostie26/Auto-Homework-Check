@@ -1,5 +1,9 @@
 # Nhật ký thay đổi — Auto Homework Check
 
+## 2026-12-01 — AHC-A01
+
+- Thêm phép thử Python qua Meta oEmbed và [báo cáo](experiments/stage_a/AHC-A01.md). HTTP 200 cho URL đích, HTTP 400 cho đối chứng. Gate P0.1 live vẫn bị chặn.
+
 ## 2026-12-01 — Đồng bộ DOCSET-0.1.1 lên GitHub
 
 - Nhập nguyên trạng Handover.md, README.md và Technical Requirements.md từ AHC-DOCSET-0.1.1.zip.

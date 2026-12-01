@@ -7,6 +7,7 @@ Checkpoint ngày 2026-12-01 (UTC+07:00). Giai đoạn P0 Discovery / Feasibility
 | Kết nối GitHub | VERIFIED | Codex đã ghi commit đầu tiên [6dfc292](https://github.com/Bostie26/Auto-Homework-Check/commit/6dfc2926fbf9c5d2821238f582aba9a94db89edc) và đọc lại CONNECTION_TEST.md từ main. |
 | Đồng bộ DOCSET-0.1.1 | Hoàn tất khi commit này có trên main | Ba tệp nguồn được nhập nguyên trạng. [AGENTS.md](AGENTS.md) mô tả cách bàn giao và đối chiếu bằng chứng qua GitHub. |
 | P0.1 — Khả thi Facebook | BLOCKED cho tích hợp live | Đã có ma trận sơ bộ trong [Technical Requirements §13](Technical%20Requirements.md#13-p01--ma-trận-khả-thi-sơ-bộ-2026-12-01). Còn thiếu quyền Meta và mẫu hợp lệ. |
+| AHC-A01 — Facebook Post Access | VERIFIED cho tham chiếu oEmbed | HTTP 200 và mã nhúng khớp URL mục tiêu. Nội dung và quyền truy cập live ngoài oEmbed chưa được xác minh. [Báo cáo và cách chạy](experiments/stage_a/AHC-A01.md). |
 | P0.2 — Khả thi AI | NOT STARTED | Sau khi được giao phạm vi, chuẩn bị audio giả lập hoặc được phép, nhãn giáo viên, rubric và ngưỡng QA. Có thể đánh giá độc lập với quyền Facebook. |
 | P1 — Core MVP | NOT STARTED | Local import, tách audio, chấm, feedback nháp, review và lưu dữ liệu. Chờ phê duyệt bootstrap và điều kiện P0.2. |
 | P2 — Batch và UI | NOT STARTED | Sau P1, kiểm tra queue, restart, chống trùng, mapping và ngân sách. |

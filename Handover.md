@@ -120,3 +120,8 @@ Next action cụ thể:
 - P0.1: đã có ma trận sơ bộ (Technical Requirements §13); chưa thử nghiệm live, chưa xác minh quyền Meta hoặc quyền xử lý dữ liệu học sinh.
 - Next action: dùng Codex hoặc upload ba file thủ công để khởi tạo repo; xác minh commit và đọc lại nội dung. Song song, xác định loại comment/video thực tế bằng mẫu mô phỏng hoặc dữ liệu được phép; chuẩn bị fixture audio giả lập cho P0.2. Không tự chuyển sang bot Facebook live.
 - Bộ DOCSET-0.1.1 này là bản local chưa đồng bộ. Baseline AHC-ARCH-0.1 giữ nguyên.
+
+## 9. Checkpoint 003 — AHC-A01
+
+- Đã chạy phép thử Python qua API oEmbed của Meta. HTTP 200 và mã nhúng tham chiếu đúng URL bài viết. Đối chứng ID 0/0 nhận HTTP 400. [Báo cáo và lệnh tái hiện](experiments/stage_a/AHC-A01.md).
+- Chưa xác minh hiển thị nội dung, loại bài đăng hoặc quyền đọc ngoài oEmbed. P0.1 vẫn BLOCKED cho tích hợp live. Nếu tiếp tục đánh giá quyền đọc, bước tiếp theo là xác định loại bài đăng và đối chiếu endpoint cùng quyền của ứng dụng cho đúng loại bài.
