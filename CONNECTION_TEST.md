@@ -1,0 +1,3 @@
+- Project: Auto Homework Check
+- Agent: Codex
+- Purpose: Verify communication between ChatGPT and Codex through GitHub.
